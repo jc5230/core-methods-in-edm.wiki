@@ -1,0 +1,18 @@
+#Matrix Multiplication
+```
+#Transpose matrix to produce a person x person matrix
+D5 <- D4 %*% t(D4)
+diag(D5) <- NA
+```
+#Graphing
+```{r}
+g <- graph.adjacency(D5,mode="undirected")
+plot(g,layout=layout.fruchterman.reingold, vertex.size=3)
+```
+#Centrality
+```{r}
+#Calculate the degree centrality of the nodes, showing who has the most connections
+degree(g)
+#Calculate the betweeness centrality, showing how many "shortest paths" pass through each node. This turns out to be uniformative for this graph as there are a bunch of people who are almost equally connected and a bunch of people who are unconnected.
+betweenness(g)
+```
