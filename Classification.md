@@ -22,7 +22,6 @@ rpart.plot(c.tree)
 ```
 <img width="1024" alt="rpart 1" src="https://user-images.githubusercontent.com/55116585/69193790-961d7680-0af5-11ea-981c-feb81cbdbce8.png">
 <img width="1024" alt="rpart 2" src="https://user-images.githubusercontent.com/55116585/69193791-96b60d00-0af5-11ea-9997-1019380284a2.png">
-![rpart 3](https://user-images.githubusercontent.com/55116585/69194012-1c39bd00-0af6-11ea-935a-de8a85340e9d.png)
 <img width="1024" alt="rpart 3" src="https://user-images.githubusercontent.com/55116585/69193880-d11faa00-0af5-11ea-93ff-43aeaa7c4d35.png">
 ![rpart 3](https://user-images.githubusercontent.com/55116585/69194012-1c39bd00-0af6-11ea-935a-de8a85340e9d.png)
 ![rpart 5](https://user-images.githubusercontent.com/55116585/69193786-961d7680-0af5-11ea-828c-7e82a1dfd9df.png)
